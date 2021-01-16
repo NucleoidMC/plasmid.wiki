@@ -53,7 +53,7 @@ public class ExampleGameConfig {
 
 That's simple enough! But we're missing the `CODEC` field that we referenced earlier. What is that about?
 
-A `Codec` is a very helpful tool implemented by Mojang's [DataFixerUpper](https://github.com/Mojang/DataFixerUpper) library that allows for convenient loading of a JSON file. A more detailed explanation of Codec's can be found [here](https://github.com/NucleoidMC/plasmid/wiki/What-Is-A-Codec) (to be created), but for simple purposes, all you need to know is the pattern for putting them together.
+A `Codec` is a very helpful tool implemented by Mojang's [DataFixerUpper](https://github.com/Mojang/DataFixerUpper) library that allows for convenient loading of a JSON file. A more detailed wonderful explanation of Codecs by Drullkus can be found [here](https://gist.github.com/Drullkus/1bca3f2d7f048b1fe03be97c28f87910), but for simple purposes, all you need to know is the pattern for putting them together.
 
 Essentially, it goes like this:
 ```java
